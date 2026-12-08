@@ -1,0 +1,40 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.temp
+
+# Logs brutos
+*.log
+
+# Máquinas virtuais
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+*.iso
+*.sav
+
+# Informações sensíveis
+.env
+.env.*
+!.env.example
+credentials.txt
+secrets.txt
+*.pem
+*.key
+
+# Arquivos de captura de rede
+*.pcap
+*.pcapng
