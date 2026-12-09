@@ -248,15 +248,18 @@ A documentação detalhada de cada cenário será disponibilizada no diretório 
 - [x] Seleção das ferramentas.
 - [x] Instalação do Kali Linux.
 - [x] Instalação do Metasploitable 2.
-- [ ] Configuração da rede Host-only.
-- [ ] Validação da comunicação entre as máquinas virtuais.
+- [x] Configuração da rede Host-only.
+- [x] Validação da comunicação entre as máquinas virtuais.
+- [x] Verificação das ferramentas instaladas.
+- [x] Desativação do acesso externo.
+- [x] Validação do isolamento da rede.
+- [x] Criação dos snapshots.
 - [ ] Reconhecimento dos serviços.
 - [ ] Elaboração das wordlists.
 - [ ] Testes em FTP.
 - [ ] Testes em DVWA.
 - [ ] Estudos e testes em SMB.
 - [ ] Análise das medidas de mitigação.
-- [ ] Registro das evidências.
 - [ ] Documentação final.
 
 ## ⚖️ Aviso legal e ético
